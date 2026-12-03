@@ -1,0 +1,185 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fdf6f7;
+    color: #333333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: #ffffff;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #b71c28;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #444444;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.navbar a.active {
+    background: #b71c28;
+    color: #ffffff;
+    padding: 7px 14px;
+    border-radius: 6px;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #fce4e6, #f7b8c0);
+    padding: 35px 8% 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #9e121d;
+    margin-bottom: 8px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #4a2528;
+}
+
+/* Search Box */
+.search-box {
+    background: #ffffff;
+    width: 84%;
+    margin: -40px auto 0;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    text-align: center;
+}
+
+.search-box h2 {
+    color: #9e121d;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.controls {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+select {
+    padding: 10px 14px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    min-width: 190px;
+}
+
+button {
+    background: #b71c28;
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #8f131d;
+}
+
+/* Donors Section & Cards */
+.donors {
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.donors h2 {
+    color: #9e121d;
+    margin-bottom: 8px;
+}
+
+#count {
+    display: inline-block;
+    background: #fde8ea;
+    color: #b71c28;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.blood {
+    display: inline-block;
+    background: #fde8ea;
+    color: #b71c28;
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #666666;
+    margin-bottom: 5px;
+}
+
+.card button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Footer */
+footer {
+    background: #b71c28;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+    margin-top: 30px;
+}
